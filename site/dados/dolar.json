@@ -5,10 +5,10 @@
  "licenca": "ODbL 1.0 (Open Data Commons Open Database License)",
  "licenca_url": "https://opendatacommons.org/licenses/odbl/1-0/",
  "atribuicao": "Dados originais da fonte indicada, sob ODbL. Esta base derivada também é oferecida sob ODbL, sem trava técnica.",
- "coletado_em": "2026-12-17T12:05:25-03:00",
- "data_referencia": "2026-12-16",
+ "coletado_em": "2026-12-17T13:56:25-03:00",
+ "data_referencia": "2026-12-17",
  "status": "atualizado",
- "atraso_dias": 1,
+ "atraso_dias": 0,
  "unidade": "R$ por US$ 1",
  "historico": [
   {
@@ -1255,6 +1255,11 @@
    "data": "2026-12-16",
    "compra": 5.7685,
    "venda": 5.7691
+  },
+  {
+   "data": "2026-12-17",
+   "compra": 5.725,
+   "venda": 5.7256
   }
  ]
 }

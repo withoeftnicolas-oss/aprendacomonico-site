@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-17T12:05:25-03:00",
+ "coletado_em": "2026-12-17T13:56:25-03:00",
  "secoes": {
   "indicadores.json": {
    "status": "atualizado",
@@ -7,7 +7,7 @@
   },
   "dolar.json": {
    "status": "atualizado",
-   "data_referencia": "2026-12-16"
+   "data_referencia": "2026-12-17"
   },
   "focus.json": {
    "status": "atualizado",
