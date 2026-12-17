@@ -1,0 +1,195 @@
+{
+ "secao": "focus",
+ "fonte": "Banco Central do Brasil — Expectativas de Mercado / Focus (dados abertos)",
+ "fonte_url": "https://dadosabertos.bcb.gov.br/dataset/expectativas-mercado",
+ "licenca": "ODbL 1.0 (Open Data Commons Open Database License)",
+ "licenca_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "atribuicao": "Dados originais da fonte indicada, sob ODbL. Esta base derivada também é oferecida sob ODbL, sem trava técnica.",
+ "coletado_em": "2026-12-17T12:05:25-03:00",
+ "data_referencia": "2026-12-11",
+ "status": "atualizado",
+ "atraso_dias": 6,
+ "aviso": "Medianas das projeções de instituições consultadas pelo BCB. Projeção não é fato nem garantia.",
+ "grupos": [
+  {
+   "indicador": "IPCA",
+   "anos": [
+    {
+     "indicador": "IPCA",
+     "ano_referencia": "2026",
+     "mediana": 5.2,
+     "media": 5.1831,
+     "respondentes": 145,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "IPCA",
+     "ano_referencia": "2027",
+     "mediana": 5.3188,
+     "media": 5.3099,
+     "respondentes": 145,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "IPCA",
+     "ano_referencia": "2028",
+     "mediana": 4.02,
+     "media": 4.115,
+     "respondentes": 129,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "IPCA",
+     "ano_referencia": "2029",
+     "mediana": 4.0,
+     "media": 3.9366,
+     "respondentes": 121,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "IPCA",
+     "ano_referencia": "2030",
+     "mediana": 3.925,
+     "media": 3.886,
+     "respondentes": 116,
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "indicador": "Selic",
+   "anos": [
+    {
+     "indicador": "Selic",
+     "ano_referencia": "2027",
+     "mediana": 13.0,
+     "media": 12.9143,
+     "respondentes": 143,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Selic",
+     "ano_referencia": "2028",
+     "mediana": 11.0,
+     "media": 11.404,
+     "respondentes": 125,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Selic",
+     "ano_referencia": "2029",
+     "mediana": 10.5,
+     "media": 10.6104,
+     "respondentes": 111,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Selic",
+     "ano_referencia": "2030",
+     "mediana": 10.0,
+     "media": 10.3328,
+     "respondentes": 109,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Selic",
+     "ano_referencia": "2031",
+     "mediana": 10.0,
+     "media": 10.4107,
+     "respondentes": 14,
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "indicador": "Câmbio",
+   "anos": [
+    {
+     "indicador": "Câmbio",
+     "ano_referencia": "2026",
+     "mediana": 5.6,
+     "media": 5.6121,
+     "respondentes": 116,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Câmbio",
+     "ano_referencia": "2027",
+     "mediana": 5.5022,
+     "media": 5.5604,
+     "respondentes": 116,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Câmbio",
+     "ano_referencia": "2028",
+     "mediana": 5.6,
+     "media": 5.5752,
+     "respondentes": 93,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Câmbio",
+     "ano_referencia": "2029",
+     "mediana": 5.6,
+     "media": 5.6119,
+     "respondentes": 88,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "Câmbio",
+     "ano_referencia": "2030",
+     "mediana": 5.644,
+     "media": 5.6588,
+     "respondentes": 87,
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "indicador": "PIB Total",
+   "anos": [
+    {
+     "indicador": "PIB Total",
+     "ano_referencia": "2026",
+     "mediana": 1.6974,
+     "media": 1.7043,
+     "respondentes": 116,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "PIB Total",
+     "ano_referencia": "2027",
+     "mediana": 0.7,
+     "media": 0.7406,
+     "respondentes": 115,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "PIB Total",
+     "ano_referencia": "2028",
+     "mediana": 1.585,
+     "media": 1.528,
+     "respondentes": 88,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "PIB Total",
+     "ano_referencia": "2029",
+     "mediana": 2.0,
+     "media": 1.8656,
+     "respondentes": 76,
+     "data": "2026-12-11"
+    },
+    {
+     "indicador": "PIB Total",
+     "ano_referencia": "2030",
+     "mediana": 2.0,
+     "media": 1.9369,
+     "respondentes": 74,
+     "data": "2026-12-11"
+    }
+   ]
+  }
+ ]
+}

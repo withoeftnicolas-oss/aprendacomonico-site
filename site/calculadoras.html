@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadoras — Aprenda com o Nico</title>
+<meta name="description" content="Juros compostos com aportes e simulador genérico com IR regressivo e IOF, com as premissas na tela.">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="miolo">
+  <a class="marca" href="index.html">Aprenda com o Nico
+    <small>dados oficiais, sem complicação · @aprendacomonico</small></a>
+  <nav aria-label="Principal">
+    <a href="index.html">Dados de hoje</a>
+    <a href="calculadoras.html" aria-current="page">Calculadoras</a>
+    <a href="aprender.html">Aprender</a>
+  </nav>
+</div></header>
+<main id="conteudo">
+  <h1>Calculadoras para entender a conta</h1>
+  <p class="lead">Você digita a taxa como hipótese. Nenhuma calculadora aqui
+  escolhe produto, instituição ou diz qual é o melhor — ela só mostra a
+  matemática, para a taxa da propaganda deixar de ser um mistério.</p>
+
+  <h2>Juros compostos com aportes</h2>
+  <form class="cartao" id="form-compostos">
+    <label>Valor inicial (R$) <input name="inicial" type="number" min="0" step="any" value="1000" required></label>
+    <label>Aporte mensal (R$) <input name="aporte" type="number" min="0" step="any" value="300" required></label>
+    <label>Taxa hipotética (% ao ano) <input name="taxa" type="number" min="0" step="any" value="10" required></label>
+    <label>Por quantos meses <input name="meses" type="number" min="1" max="600" step="1" value="60" required></label>
+    <button>Calcular</button>
+    <p class="resultado" id="res-compostos" aria-live="polite"></p>
+    <p class="meta">Premissas: taxa constante o tempo todo (na vida real ela muda),
+    aporte no fim de cada mês, sem imposto, sem taxa de administração e sem inflação.
+    É uma foto da matemática, não uma promessa.</p>
+  </form>
+
+  <h2>Um aporte, com IR regressivo e IOF</h2>
+  <form class="cartao" id="form-rf">
+    <label>Valor aplicado (R$) <input name="valor" type="number" min="1" step="any" value="10000" required></label>
+    <label>Taxa hipotética (% ao ano) <input name="taxa" type="number" min="0" step="any" value="12" required></label>
+    <label>Dias corridos até o resgate <input name="dias" type="number" min="1" max="36500" step="1" value="365" required></label>
+    <label>Tributação
+      <select name="tributada">
+        <option value="sim">Tributada (IR regressivo + IOF antes de 30 dias)</option>
+        <option value="nao">Sem imposto nesta conta (só para comparar a matemática)</option>
+      </select></label>
+    <button>Calcular</button>
+    <p class="resultado" id="res-rf" aria-live="polite"></p>
+    <p class="meta">Premissas: IR da Lei nº 11.033/2004, art. 1º — 22,5% até 180 dias,
+    20% de 181 a 360, 17,5% de 361 a 720 e 15% acima de 720, só sobre o rendimento.
+    IOF do Decreto nº 6.306/2007, art. 32 e anexo, nos resgates antes de 30 dias.
+    Taxa constante, sem custódia nem outras taxas. Existem aplicações isentas e
+    fundos têm regras próprias (come-cotas, por exemplo): confira a regra do seu
+    caso antes de decidir.</p>
+  </form>
+</main>
+<footer><div class="miolo"><p>Conteúdo educacional. Simulação não é recomendação nem garantia de resultado.</p></div></footer>
+<script type="module">
+import { jurosCompostos, rendaFixaGenerica } from "./js/calculadoras.js";
+const R$ = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const pct = (v) => (v * 100).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + "%";
+document.getElementById("form-compostos").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const r = jurosCompostos({ inicial: +f.get("inicial"), aporteMensal: +f.get("aporte"),
+    taxaAnual: +f.get("taxa") / 100, meses: +f.get("meses") });
+  document.getElementById("res-compostos").innerHTML =
+    `Saldo final <strong>${R$(r.saldo)}</strong><br>Você colocou ${R$(r.investido)} e os juros hipotéticos somaram ${R$(r.juros)}.`;
+});
+document.getElementById("form-rf").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const r = rendaFixaGenerica({ valor: +f.get("valor"), taxaAnual: +f.get("taxa") / 100,
+    dias: +f.get("dias"), tributada: f.get("tributada") === "sim" });
+  document.getElementById("res-rf").innerHTML =
+    `Líquido <strong>${R$(r.liquido)}</strong><br>Rendimento bruto ${R$(r.rendimento)}` +
+    (r.iof ? ` · IOF ${R$(r.iof)} (${pct(r.aliquotaIOF)} do rendimento)` : "") +
+    (r.ir ? ` · IR ${R$(r.ir)} (${pct(r.aliquotaIR)})` : " · sem imposto nesta conta") + ".";
+});
+</script>
+</body>
+</html>
