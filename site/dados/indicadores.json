@@ -5,7 +5,7 @@
  "licenca": "ODbL 1.0 (Open Data Commons Open Database License)",
  "licenca_url": "https://opendatacommons.org/licenses/odbl/1-0/",
  "atribuicao": "Dados originais da fonte indicada, sob ODbL. Esta base derivada também é oferecida sob ODbL, sem trava técnica.",
- "coletado_em": "2026-12-17T13:56:25-03:00",
+ "coletado_em": "2026-12-18T07:33:45-03:00",
  "status": "atualizado",
  "series": [
   {
@@ -14,16 +14,12 @@
    "nome": "Meta Selic definida pelo Copom",
    "unidade": "% ao ano",
    "cadencia": "diária",
-   "data_referencia": "2026-12-17",
+   "data_referencia": "2026-12-18",
    "valor": 13.75,
    "status": "atualizado",
    "atraso_dias": 0,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
    "historico": [
-    {
-     "data": "2023-12-18",
-     "valor": 11.75
-    },
     {
      "data": "2023-12-19",
      "valor": 11.75
@@ -4403,6 +4399,10 @@
     {
      "data": "2026-12-17",
      "valor": 13.75
+    },
+    {
+     "data": "2026-12-18",
+     "valor": 13.75
     }
    ]
   },
@@ -4412,16 +4412,12 @@
    "nome": "Selic anualizada (base 252)",
    "unidade": "% ao ano",
    "cadencia": "diária",
-   "data_referencia": "2026-12-16",
+   "data_referencia": "2026-12-17",
    "valor": 13.65,
    "status": "atualizado",
    "atraso_dias": 1,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/1178-taxa-de-juros---selic-anualizada-base-252",
    "historico": [
-    {
-     "data": "2023-12-18",
-     "valor": 11.65
-    },
     {
      "data": "2023-12-19",
      "valor": 11.65
@@ -7429,6 +7425,10 @@
     {
      "data": "2026-12-16",
      "valor": 13.65
+    },
+    {
+     "data": "2026-12-17",
+     "valor": 13.65
     }
    ]
   },
@@ -7441,7 +7441,7 @@
    "data_referencia": "2026-10-01",
    "valor": 109.94936,
    "status": "atualizado",
-   "atraso_dias": 77,
+   "atraso_dias": 78,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/24364-indice-de-atividade-economica-do-banco-central-ibc-br---com-ajuste-sazonal",
    "historico": [
     {
@@ -7691,7 +7691,7 @@
    "data_referencia": "2026-10-01",
    "valor": 69.34,
    "status": "atualizado",
-   "atraso_dias": 77,
+   "atraso_dias": 78,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
    "historico": [
     {
@@ -7941,13 +7941,9 @@
    "data_referencia": "2026-12-16",
    "valor": 356278.0,
    "status": "atualizado",
-   "atraso_dias": 1,
+   "atraso_dias": 2,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/13621-reservas-internacionais---conceito-caixa---total---diaria",
    "historico": [
-    {
-     "data": "2023-12-18",
-     "valor": 352543.0
-    },
     {
      "data": "2023-12-19",
      "valor": 353248.0
