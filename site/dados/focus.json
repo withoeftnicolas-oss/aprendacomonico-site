@@ -5,10 +5,10 @@
  "licenca": "ODbL 1.0 (Open Data Commons Open Database License)",
  "licenca_url": "https://opendatacommons.org/licenses/odbl/1-0/",
  "atribuicao": "Dados originais da fonte indicada, sob ODbL. Esta base derivada também é oferecida sob ODbL, sem trava técnica.",
- "coletado_em": "2026-12-21T07:42:20-03:00",
- "data_referencia": "2026-12-11",
+ "coletado_em": "2026-12-22T07:38:08-03:00",
+ "data_referencia": "2026-12-18",
  "status": "atualizado",
- "atraso_dias": 10,
+ "atraso_dias": 4,
  "aviso": "Medianas das projeções de instituições consultadas pelo BCB. Projeção não é fato nem garantia.",
  "grupos": [
   {
@@ -17,42 +17,42 @@
     {
      "indicador": "IPCA",
      "ano_referencia": "2026",
-     "mediana": 5.2,
-     "media": 5.1831,
-     "respondentes": 145,
-     "data": "2026-12-11"
+     "mediana": 5.2028,
+     "media": 5.1991,
+     "respondentes": 149,
+     "data": "2026-12-18"
     },
     {
      "indicador": "IPCA",
      "ano_referencia": "2027",
-     "mediana": 5.3188,
-     "media": 5.3099,
-     "respondentes": 145,
-     "data": "2026-12-11"
+     "mediana": 5.3765,
+     "media": 5.3632,
+     "respondentes": 149,
+     "data": "2026-12-18"
     },
     {
      "indicador": "IPCA",
      "ano_referencia": "2028",
-     "mediana": 4.02,
-     "media": 4.115,
-     "respondentes": 129,
-     "data": "2026-12-11"
+     "mediana": 4.0728,
+     "media": 4.1328,
+     "respondentes": 133,
+     "data": "2026-12-18"
     },
     {
      "indicador": "IPCA",
      "ano_referencia": "2029",
      "mediana": 4.0,
-     "media": 3.9366,
-     "respondentes": 121,
-     "data": "2026-12-11"
+     "media": 3.9322,
+     "respondentes": 123,
+     "data": "2026-12-18"
     },
     {
      "indicador": "IPCA",
      "ano_referencia": "2030",
-     "mediana": 3.925,
-     "media": 3.886,
-     "respondentes": 116,
-     "data": "2026-12-11"
+     "mediana": 3.95,
+     "media": 3.8708,
+     "respondentes": 118,
+     "data": "2026-12-18"
     }
    ]
   },
@@ -62,42 +62,42 @@
     {
      "indicador": "Selic",
      "ano_referencia": "2027",
-     "mediana": 13.0,
-     "media": 12.9143,
-     "respondentes": 143,
-     "data": "2026-12-11"
+     "mediana": 12.75,
+     "media": 12.9245,
+     "respondentes": 149,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Selic",
      "ano_referencia": "2028",
      "mediana": 11.0,
-     "media": 11.404,
-     "respondentes": 125,
-     "data": "2026-12-11"
+     "media": 11.4272,
+     "respondentes": 134,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Selic",
      "ano_referencia": "2029",
      "mediana": 10.5,
-     "media": 10.6104,
-     "respondentes": 111,
-     "data": "2026-12-11"
+     "media": 10.6304,
+     "respondentes": 115,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Selic",
      "ano_referencia": "2030",
      "mediana": 10.0,
-     "media": 10.3328,
-     "respondentes": 109,
-     "data": "2026-12-11"
+     "media": 10.3277,
+     "respondentes": 113,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Selic",
      "ano_referencia": "2031",
      "mediana": 10.0,
-     "media": 10.4107,
-     "respondentes": 14,
-     "data": "2026-12-11"
+     "media": 10.2455,
+     "respondentes": 55,
+     "data": "2026-12-18"
     }
    ]
   },
@@ -107,42 +107,42 @@
     {
      "indicador": "Câmbio",
      "ano_referencia": "2026",
-     "mediana": 5.6,
-     "media": 5.6121,
-     "respondentes": 116,
-     "data": "2026-12-11"
+     "mediana": 5.68,
+     "media": 5.6388,
+     "respondentes": 121,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Câmbio",
      "ano_referencia": "2027",
-     "mediana": 5.5022,
-     "media": 5.5604,
-     "respondentes": 116,
-     "data": "2026-12-11"
+     "mediana": 5.55,
+     "media": 5.5876,
+     "respondentes": 122,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Câmbio",
      "ano_referencia": "2028",
      "mediana": 5.6,
-     "media": 5.5752,
-     "respondentes": 93,
-     "data": "2026-12-11"
+     "media": 5.5952,
+     "respondentes": 96,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Câmbio",
      "ano_referencia": "2029",
-     "mediana": 5.6,
-     "media": 5.6119,
-     "respondentes": 88,
-     "data": "2026-12-11"
+     "mediana": 5.61,
+     "media": 5.6367,
+     "respondentes": 91,
+     "data": "2026-12-18"
     },
     {
      "indicador": "Câmbio",
      "ano_referencia": "2030",
-     "mediana": 5.644,
-     "media": 5.6588,
-     "respondentes": 87,
-     "data": "2026-12-11"
+     "mediana": 5.6971,
+     "media": 5.687,
+     "respondentes": 89,
+     "data": "2026-12-18"
     }
    ]
   },
@@ -152,42 +152,42 @@
     {
      "indicador": "PIB Total",
      "ano_referencia": "2026",
-     "mediana": 1.6974,
-     "media": 1.7043,
-     "respondentes": 116,
-     "data": "2026-12-11"
+     "mediana": 1.6949,
+     "media": 1.6784,
+     "respondentes": 125,
+     "data": "2026-12-18"
     },
     {
      "indicador": "PIB Total",
      "ano_referencia": "2027",
-     "mediana": 0.7,
-     "media": 0.7406,
-     "respondentes": 115,
-     "data": "2026-12-11"
+     "mediana": 0.6,
+     "media": 0.655,
+     "respondentes": 124,
+     "data": "2026-12-18"
     },
     {
      "indicador": "PIB Total",
      "ano_referencia": "2028",
-     "mediana": 1.585,
-     "media": 1.528,
-     "respondentes": 88,
-     "data": "2026-12-11"
+     "mediana": 1.6,
+     "media": 1.5295,
+     "respondentes": 93,
+     "data": "2026-12-18"
     },
     {
      "indicador": "PIB Total",
      "ano_referencia": "2029",
-     "mediana": 2.0,
-     "media": 1.8656,
-     "respondentes": 76,
-     "data": "2026-12-11"
+     "mediana": 1.97,
+     "media": 1.8515,
+     "respondentes": 81,
+     "data": "2026-12-18"
     },
     {
      "indicador": "PIB Total",
      "ano_referencia": "2030",
      "mediana": 2.0,
-     "media": 1.9369,
-     "respondentes": 74,
-     "data": "2026-12-11"
+     "media": 1.931,
+     "respondentes": 80,
+     "data": "2026-12-18"
     }
    ]
   }
