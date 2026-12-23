@@ -7,7 +7,7 @@
  "atribuicao": "Dados originais da fonte indicada, sob ODbL. Esta base derivada também é oferecida sob ODbL, sem trava técnica.",
  "coletado_em": "2026-12-22T07:38:08-03:00",
  "data_referencia": "2026-12-21",
- "status": "atualizado",
+ "status": "indisponivel",
  "atraso_dias": 1,
  "aviso": "Taxas e preços oficiais da manhã da data-base, como publicados. Não é cotação ao vivo e nenhum título é destacado como melhor.",
  "titulos": [
@@ -475,5 +475,10 @@
    "pu_compra": 20472.31,
    "pu_venda": 20453.28
   }
- ]
+ ],
+ "ultima_falha": {
+  "em": "2026-12-23T07:39:10-03:00",
+  "motivo": "falha após 3 tentativas: <urlopen error timed out>",
+  "nota": "números abaixo são o último dado bom, da data de referência indicada"
+ }
 }

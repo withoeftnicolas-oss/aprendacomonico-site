@@ -5,7 +5,7 @@
  "licenca": "ODbL 1.0 (Open Data Commons Open Database License)",
  "licenca_url": "https://opendatacommons.org/licenses/odbl/1-0/",
  "atribuicao": "Dados originais da fonte indicada, sob ODbL. Esta base derivada também é oferecida sob ODbL, sem trava técnica.",
- "coletado_em": "2026-12-22T07:38:08-03:00",
+ "coletado_em": "2026-12-23T07:39:10-03:00",
  "status": "atualizado",
  "series": [
   {
@@ -14,16 +14,12 @@
    "nome": "Meta Selic definida pelo Copom",
    "unidade": "% ao ano",
    "cadencia": "diária",
-   "data_referencia": "2026-12-22",
+   "data_referencia": "2026-12-23",
    "valor": 13.75,
    "status": "atualizado",
    "atraso_dias": 0,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
    "historico": [
-    {
-     "data": "2023-12-23",
-     "valor": 11.75
-    },
     {
      "data": "2023-12-24",
      "valor": 11.75
@@ -4403,6 +4399,10 @@
     {
      "data": "2026-12-22",
      "valor": 13.75
+    },
+    {
+     "data": "2026-12-23",
+     "valor": 13.75
     }
    ]
   },
@@ -4412,7 +4412,7 @@
    "nome": "Selic anualizada (base 252)",
    "unidade": "% ao ano",
    "cadencia": "diária",
-   "data_referencia": "2026-12-21",
+   "data_referencia": "2026-12-22",
    "valor": 13.65,
    "status": "atualizado",
    "atraso_dias": 1,
@@ -7421,6 +7421,10 @@
     {
      "data": "2026-12-21",
      "valor": 13.65
+    },
+    {
+     "data": "2026-12-22",
+     "valor": 13.65
     }
    ]
   },
@@ -7433,7 +7437,7 @@
    "data_referencia": "2026-10-01",
    "valor": 109.94936,
    "status": "atualizado",
-   "atraso_dias": 82,
+   "atraso_dias": 83,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/24364-indice-de-atividade-economica-do-banco-central-ibc-br---com-ajuste-sazonal",
    "historico": [
     {
@@ -7683,7 +7687,7 @@
    "data_referencia": "2026-10-01",
    "valor": 69.34,
    "status": "atualizado",
-   "atraso_dias": 82,
+   "atraso_dias": 83,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado",
    "historico": [
     {
@@ -7930,10 +7934,10 @@
    "nome": "Reservas internacionais (caixa)",
    "unidade": "US$ milhões",
    "cadencia": "diária",
-   "data_referencia": "2026-12-18",
-   "valor": 355960.0,
+   "data_referencia": "2026-12-21",
+   "valor": 355811.0,
    "status": "atualizado",
-   "atraso_dias": 4,
+   "atraso_dias": 2,
    "metadado_licenca": "https://dadosabertos.bcb.gov.br/dataset/13621-reservas-internacionais---conceito-caixa---total---diaria",
    "historico": [
     {
@@ -10935,6 +10939,10 @@
     {
      "data": "2026-12-18",
      "valor": 355960.0
+    },
+    {
+     "data": "2026-12-21",
+     "valor": 355811.0
     }
    ]
   }
