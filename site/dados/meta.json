@@ -1,9 +1,9 @@
 {
- "coletado_em": "2026-12-27T07:25:35-03:00",
+ "coletado_em": "2026-12-28T07:44:33-03:00",
  "secoes": {
   "indicadores.json": {
    "status": "atualizado",
-   "data_referencia": "2026-12-27"
+   "data_referencia": "2026-12-28"
   },
   "dolar.json": {
    "status": "atualizado",
@@ -14,7 +14,7 @@
    "data_referencia": "2026-12-18"
   },
   "tesouro.json": {
-   "status": "atualizado",
+   "status": "atrasado",
    "data_referencia": "2026-12-23"
   }
  }
