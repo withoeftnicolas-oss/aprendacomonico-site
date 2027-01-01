@@ -1,13 +1,13 @@
 {
- "coletado_em": "2026-12-31T07:41:10-03:00",
+ "coletado_em": "2027-01-01T07:39:42-03:00",
  "secoes": {
   "indicadores.json": {
    "status": "atrasado",
-   "data_referencia": "2026-12-31"
+   "data_referencia": "2027-01-01"
   },
   "dolar.json": {
    "status": "atualizado",
-   "data_referencia": "2026-12-30"
+   "data_referencia": "2026-12-31"
   },
   "focus.json": {
    "status": "atualizado",
